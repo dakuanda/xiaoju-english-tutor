@@ -166,6 +166,16 @@ macOS 也可以直接双击 **`start.command`**（或 `打开小橘英语角.com
 - 目前只含上册内容；还缺下册、音标/单词卡、录音回放、家长周报等。
 - 只在 macOS 的 Chrome 上做过主要验证；手机/iPad 需要局域网访问或 PWA，可另外做。
 
+## 支持这个项目
+
+如果小橘英语角对你有帮助，可以在爱发电请作者喝杯咖啡：
+
+**👉 [https://afdian.com/a/liuzhikuan](https://afdian.com/a/liuzhikuan)**
+
+- 赞助用于 DeepSeek API 联调、内容维护，以及后续下册、听力内容等的开发。
+- 不赞助也可以完整使用课本陪练；AI 自由聊需要自备 DeepSeek API Key。
+- GitHub 仓库页面的 **Sponsor** 按钮也会跳转到这个页面。
+
 ## 非官方声明与 License
 
 本项目是个人家庭学习项目，与 DeepSeek（深度求索）、冀教版教材出版方无关；教材名称仅用于说明内容范围。DeepSeek 是其各自权利人的商标/产品。
