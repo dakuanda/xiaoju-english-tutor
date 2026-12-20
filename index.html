@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FFF8EC">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <title>小橘英语角 · 四到六年级英语口语陪练</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="ai.css">
+</head>
+<body>
+  <!-- 矢量小橘：老师和头像 -->
+  <svg class="svg-defs" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="catBodyGrad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#FFC777"/><stop offset="1" stop-color="#F2A03D"/>
+      </linearGradient>
+      <linearGradient id="catHeadGrad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#FFCE87"/><stop offset="1" stop-color="#F6A443"/>
+      </linearGradient>
+      <linearGradient id="scarfGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#2DB5AA"/><stop offset="1" stop-color="#16857D"/>
+      </linearGradient>
+    </defs>
+    <symbol id="catFace" viewBox="0 0 64 64">
+      <path d="M11 28 L8 8 Q8 4 13 6 L29 16 Z" fill="#F5A23F"/>
+      <path d="M53 28 L56 8 Q56 4 51 6 L35 16 Z" fill="#F5A23F"/>
+      <circle cx="32" cy="37" r="25" fill="#FFB65C"/>
+      <path d="M11 28 L9 13 L22 20 Z" fill="#FFD7C8"/>
+      <path d="M53 28 L55 13 L42 20 Z" fill="#FFD7C8"/>
+      <ellipse cx="32" cy="45" rx="14" ry="10" fill="#FFF8EC"/>
+      <ellipse cx="22" cy="34" rx="3.5" ry="4.6" fill="#322A26"/>
+      <ellipse cx="42" cy="34" rx="3.5" ry="4.6" fill="#322A26"/>
+      <circle cx="23.2" cy="32.4" r="1.1" fill="#fff"/>
+      <circle cx="43.2" cy="32.4" r="1.1" fill="#fff"/>
+      <path d="M29 40 Q32 38 35 40 Q34 43 32 43 Q30 43 29 40Z" fill="#F28F8E"/>
+      <path d="M32 43 Q32 46 29 47 M32 43 Q32 46 35 47" fill="none" stroke="#7A5138" stroke-width="1.5" stroke-linecap="round"/>
+      <ellipse cx="15" cy="41" rx="4" ry="2.5" fill="#FFA18E" opacity=".6"/>
+      <ellipse cx="49" cy="41" rx="4" ry="2.5" fill="#FFA18E" opacity=".6"/>
+    </symbol>
+    <symbol id="catTeacher" viewBox="0 0 320 320">
+      <ellipse cx="160" cy="296" rx="100" ry="13" fill="#D8C1A0" opacity=".42"/>
+      <!-- tail -->
+      <path d="M234 256 C298 274 311 209 276 190" fill="none" stroke="#F3A13F" stroke-width="22" stroke-linecap="round"/>
+      <path d="M281 196 C282 190 280 184 276 179" fill="none" stroke="#FFC777" stroke-width="22" stroke-linecap="round"/>
+      <!-- body -->
+      <ellipse cx="160" cy="238" rx="93" ry="67" fill="url(#catBodyGrad)"/>
+      <ellipse cx="160" cy="250" rx="59" ry="47" fill="#FFF5E5"/>
+      <!-- scarf -->
+      <path d="M88 180 C112 198 208 198 232 180 C238 195 227 209 208 213 L214 262 C204 266 187 262 181 256 L170 218 C139 222 108 210 88 195 Z" fill="url(#scarfGrad)"/>
+      <circle cx="158" cy="207" r="9" fill="#FFD35C"/>
+      <path d="M154 203 L158 199 L162 203 L161 208 L155 208 Z" fill="#FFF8EC"/>
+      <!-- ears -->
+      <path d="M80 98 L70 30 Q69 19 82 25 L130 49 Z" fill="#F3A13F"/>
+      <path d="M89 84 L84 42 L115 57 Z" fill="#FFD7C8"/>
+      <path d="M240 98 L250 30 Q251 19 238 25 L190 49 Z" fill="#F3A13F"/>
+      <path d="M231 84 L236 42 L205 57 Z" fill="#FFD7C8"/>
+      <!-- head -->
+      <ellipse cx="160" cy="127" rx="88" ry="75" fill="url(#catHeadGrad)"/>
+      <!-- soft forehead stripes -->
+      <path d="M139 63 Q143 76 138 88" fill="none" stroke="#E38B2B" stroke-width="7" stroke-linecap="round" opacity=".62"/>
+      <path d="M160 56 Q163 71 160 86" fill="none" stroke="#E38B2B" stroke-width="7" stroke-linecap="round" opacity=".62"/>
+      <path d="M181 63 Q177 76 182 88" fill="none" stroke="#E38B2B" stroke-width="7" stroke-linecap="round" opacity=".62"/>
+      <!-- cheeks -->
+      <ellipse cx="160" cy="156" rx="50" ry="32" fill="#FFF8EC"/>
+      <ellipse cx="125" cy="157" rx="27" ry="24" fill="#FFF8EC"/>
+      <ellipse cx="195" cy="157" rx="27" ry="24" fill="#FFF8EC"/>
+      <!-- eyes -->
+      <ellipse cx="126" cy="120" rx="14" ry="18" fill="#322A26"/>
+      <ellipse cx="194" cy="120" rx="14" ry="18" fill="#322A26"/>
+      <circle cx="131" cy="113" r="5" fill="#fff"/>
+      <circle cx="199" cy="113" r="5" fill="#fff"/>
+      <circle cx="122" cy="127" r="2.3" fill="#fff" opacity=".8"/>
+      <circle cx="190" cy="127" r="2.3" fill="#fff" opacity=".8"/>
+      <!-- blush -->
+      <ellipse cx="97" cy="149" rx="17" ry="9" fill="#FF9A88" opacity=".52"/>
+      <ellipse cx="223" cy="149" rx="17" ry="9" fill="#FF9A88" opacity=".52"/>
+      <!-- nose and mouth -->
+      <path d="M153 146 Q160 142 167 146 Q165 153 160 153 Q155 153 153 146 Z" fill="#EF8A8A"/>
+      <path d="M160 153 Q160 160 151 162 M160 153 Q160 160 169 162" fill="none" stroke="#7D5339" stroke-width="3.2" stroke-linecap="round"/>
+      <!-- whiskers -->
+      <path d="M78 143 L49 136 M80 153 L50 156 M84 163 L58 172" fill="none" stroke="#D39A60" stroke-width="2.4" stroke-linecap="round" opacity=".8"/>
+      <path d="M242 143 L271 136 M240 153 L270 156 M236 163 L262 172" fill="none" stroke="#D39A60" stroke-width="2.4" stroke-linecap="round" opacity=".8"/>
+      <!-- paws -->
+      <ellipse cx="117" cy="274" rx="30" ry="23" fill="#FFC777"/>
+      <ellipse cx="203" cy="274" rx="30" ry="23" fill="#FFC777"/>
+      <path d="M108 279 Q110 285 114 287 M122 279 Q120 285 116 287 M196 279 Q198 285 202 287 M210 279 Q208 285 204 287" fill="none" stroke="#E18F2D" stroke-width="2.4" stroke-linecap="round" opacity=".75"/>
+      <path d="M104 266 Q117 259 130 266 M190 266 Q203 259 216 266" fill="none" stroke="#FFF3DF" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+    </symbol>
+  </svg>
+
+  <div class="bg-decor" aria-hidden="true">
+    <span class="bg-blob blob-one"></span>
+    <span class="bg-blob blob-two"></span>
+    <span class="bg-blob blob-three"></span>
+    <span class="bg-letter letter-a">A</span>
+    <span class="bg-letter letter-b">B</span>
+    <span class="bg-letter letter-c">C</span>
+    <span class="bg-letter letter-d">Hi!</span>
+  </div>
+
+  <header class="topbar">
+    <button class="brand" id="brandBtn" type="button" aria-label="回到小橘英语角首页">
+      <span class="brand-logo"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#catFace"></use></svg></span>
+      <span class="brand-text">
+        <strong>小橘英语角</strong>
+        <small>四到六年级 · 英语口语陪练</small>
+      </span>
+    </button>
+    <div class="top-actions">
+      <div class="star-bank" id="starBank" title="已经获得的小星星" aria-label="小星星数量">
+        <span class="star-icon">⭐</span><strong id="totalStars">0</strong>
+      </div>
+      <button class="icon-btn" id="settingsBtn" type="button" aria-label="打开家长设置" title="家长设置">⚙️</button>
+    </div>
+  </header>
+
+  <main id="app">
+    <!-- 首页 -->
+    <section class="view home-view" id="homeView">
+      <div class="hero">
+        <div class="hero-visual">
+          <span class="hero-sun"></span>
+          <span class="hero-ring"></span>
+          <span class="hero-sparkle sparkle-one">✦</span>
+          <span class="hero-sparkle sparkle-two">✦</span>
+          <span class="hero-sparkle sparkle-three">✧</span>
+          <svg class="hero-cat" viewBox="0 0 320 320" aria-hidden="true"><use href="#catTeacher"></use></svg>
+          <span class="float-chip chip-hello">Hello!</span>
+          <span class="float-chip chip-wait">慢慢想，我等你 <span>⏳</span></span>
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow"><span>✦</span> 冀教版（三起）· 四到六年级</p>
+          <h1>跟小橘老师<br><span>用英语聊聊天</span></h1>
+          <p class="hero-lead">每次只问一个问题。先想一想，再开口；说错了也没关系，小橘会等你。</p>
+          <div class="hero-feats" aria-label="功能特点">
+            <span>🎤 开口说英语</span>
+            <span>⏳ 留思考时间</span>
+            <span>💡 卡住有提示</span>
+          </div>
+          <button class="primary-btn hero-cta" id="startRandomBtn" type="button">帮我选一个话题 <span aria-hidden="true">→</span></button>
+          <p class="hero-note">也可以往下选年级和单元 · 每个话题 4 句对话，3–5 分钟</p>
+        </div>
+      </div>
+
+      <!-- AI 自由聊入口 -->
+      <div class="ai-banner" id="aiBanner">
+        <span class="ai-banner-glow"></span>
+        <div class="ai-banner-icon">🎙️</div>
+        <div class="ai-banner-copy">
+          <span class="ai-banner-kicker">NEW · REAL-TIME VOICE</span>
+          <h3>AI 自由聊</h3>
+          <p>接 DeepSeek：孩子随便说，小橘用语音接话。说完自动识别，回答自动朗读，再继续听。</p>
+        </div>
+        <div class="ai-banner-action">
+          <button class="ai-banner-btn" id="aiEntryBtn" type="button">开始语音对话 <span aria-hidden="true">→</span></button>
+          <span class="ai-banner-status" id="aiHomeStatus">正在检查 API 状态…</span>
+        </div>
+      </div>
+
+      <div class="section-head">
+        <div class="section-title">
+          <h2>今天想聊什么？</h2>
+          <p>一次只聊一个话题，不赶进度</p>
+        </div>
+        <div class="grade-tabs" id="gradeTabs" role="tablist" aria-label="选择年级"></div>
+      </div>
+      <p class="book-line" id="bookLine"></p>
+      <div class="topic-grid" id="topicGrid"></div>
+
+      <div class="parent-note">
+        <span class="parent-note-icon">👩‍👧</span>
+        <div>
+          <strong>给家长的小提示</strong>
+          <p>右上角 ⚙️ 可以把思考时间调成 5 / 8 / 12 秒。建议一次只聊一个话题；不催、不抢答、不急着纠错，先让孩子敢开口。答完一句就有一颗小星星。</p>
+        </div>
+      </div>
+      <footer class="home-footer">小橘英语角 · 内容按冀教版（三起）新教材上册整理 · 课本陪练 + DeepSeek 语音自由聊</footer>
+    </section>
+
+    <!-- 对话页 -->
+    <section class="view chat-view" id="chatView" hidden>
+      <div class="chat-head">
+        <button class="back-btn" id="backBtn" type="button">← 换话题</button>
+        <div class="chat-topic">
+          <span class="chat-topic-icon" id="chatEmoji">🏫</span>
+          <div class="chat-topic-text">
+            <strong id="chatTopic">School life</strong>
+            <small id="chatSub">四年级上册 · Unit 1</small>
+          </div>
+        </div>
+        <div class="chat-progress">
+          <span id="progressText">1 / 4</span>
+          <div class="progress-dots" id="progressDots" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="chat-shell">
+        <div class="messages" id="messages" aria-live="polite"></div>
+
+        <div class="dock">
+          <div class="think-panel" id="thinkPanel">
+            <div class="ring" id="thinkRing" style="--p:0">
+              <div class="ring-inner"><span id="thinkNum">🎧</span><small id="thinkUnit">听</small></div>
+            </div>
+            <div class="think-copy">
+              <strong id="thinkTitle">先听小橘问问题</strong>
+              <span id="thinkSub">听完再留一点时间想一想</span>
+            </div>
+            <div class="think-sparkles" aria-hidden="true"><i></i><i></i><i></i></div>
+          </div>
+
+          <div class="ready-banner" id="readyBanner" hidden>
+            <span>✨</span> <span id="readyText">想好了就开口，小橘听着呢</span>
+          </div>
+
+          <div class="answer-dock" id="answerDock" hidden>
+            <button class="mic-btn" id="micBtn" type="button" aria-label="点一下开始说英语">
+              <span class="mic-emoji" id="micEmoji">🎤</span>
+              <span class="mic-text">
+                <strong id="micLabel">点一下，开始说</strong>
+                <small id="micHint">说完再点一下结束</small>
+              </span>
+            </button>
+            <div class="type-box">
+              <input id="answerInput" type="text" autocomplete="off" autocapitalize="sentences" spellcheck="false" placeholder="也可以打字回答，比如：I like English." aria-label="输入英语回答" disabled>
+              <button class="send-btn" id="sendBtn" type="button" disabled>发送</button>
+            </div>
+          </div>
+
+          <div class="hint-row" id="hintRow">
+            <button class="chip-btn" id="replayBtn" type="button">🔊 再听一遍</button>
+            <button class="chip-btn" id="zhBtn" type="button" aria-pressed="false">🀄 中文意思</button>
+            <button class="chip-btn" id="hintBtn" type="button">💡 给点提示</button>
+            <button class="chip-btn chip-skip" id="skipBtn" type="button">↷ 跳过</button>
+          </div>
+          <div class="hint-card" id="hintCard" hidden></div>
+
+          <div class="next-row" id="nextRow" hidden>
+            <button class="secondary-btn" id="retryBtn" type="button" hidden>再试一次</button>
+            <button class="primary-btn" id="nextBtn" type="button">下一句 →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 小结页 -->
+    <section class="view summary-view" id="summaryView" hidden>
+      <div class="summary-card">
+        <div class="summary-top">
+          <span class="summary-sun"></span>
+          <svg class="summary-cat" viewBox="0 0 320 320" aria-hidden="true"><use href="#catTeacher"></use></svg>
+          <span class="summary-star s1">★</span>
+          <span class="summary-star s2">★</span>
+          <span class="summary-star s3">★</span>
+        </div>
+        <p class="summary-kicker">WELL DONE</p>
+        <h2 id="summaryTitle">今天聊得真不错！</h2>
+        <p class="summary-sub" id="summarySub"></p>
+        <div class="summary-stars" id="summaryStars"></div>
+        <p class="summary-line" id="summaryLine"></p>
+        <div class="summary-recap" id="summaryRecap"></div>
+        <div class="summary-actions">
+          <button class="secondary-btn" id="againBtn" type="button">再聊一次</button>
+          <button class="primary-btn" id="homeBtn" type="button">换个话题 <span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+    <!-- AI 自由聊 · 语音通话页 -->
+    <section class="view ai-view" id="aiView" data-phase="idle" hidden>
+      <div class="ai-head">
+        <button class="back-btn" id="aiBackBtn" type="button">← 回首页</button>
+        <div class="ai-head-title">
+          <span class="ai-head-icon">🎙️</span>
+          <div>
+            <strong>AI 自由聊</strong>
+            <small>DeepSeek 语音对话 · 按量计费</small>
+          </div>
+        </div>
+        <div class="ai-grade-switch" id="aiGradeTabs" role="group" aria-label="选择 AI 对话难度"></div>
+      </div>
+
+      <div class="ai-shell">
+        <div class="ai-stage" id="aiStage">
+          <div class="ai-orb" id="aiOrb" aria-hidden="true">
+            <span class="ai-orb-ring ring-a"></span>
+            <span class="ai-orb-ring ring-b"></span>
+            <svg class="ai-cat" viewBox="0 0 320 320"><use href="#catTeacher"></use></svg>
+            <div class="ai-bars"><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div class="ai-status-pill" id="aiStatusPill"><span class="ai-dot"></span><span id="aiStatusText">准备好了</span></div>
+          <div class="ai-error" id="aiError" role="alert" hidden></div>
+          <div class="ai-setup-card" id="aiSetupCard" hidden>
+            <strong>先连接 DeepSeek API</strong>
+            <p>AI 自由聊需要你的 DeepSeek API Key；语音识别、对话和朗读都会通过 DeepSeek 完成。填写 Key 后就能开始。</p>
+            <button class="primary-btn" id="aiSetupBtn" type="button">去填写 API Key →</button>
+          </div>
+          <div class="ai-transcript" id="aiTranscript" aria-live="polite"></div>
+        </div>
+
+        <div class="ai-dock">
+          <div class="ai-call-row">
+            <button class="ai-mic-btn" id="aiMicBtn" type="button" aria-label="开始说英语">
+              <span class="ai-mic-icon" id="aiMicEmoji">🎙️</span>
+              <span class="ai-mic-copy">
+                <strong id="aiMicLabel">点一下，开始说英语</strong>
+                <small id="aiMicSub">说完会自动停下，小橘接着聊</small>
+              </span>
+            </button>
+            <button class="secondary-btn ai-interrupt-btn" id="aiInterruptBtn" type="button" hidden>打断小橘</button>
+            <button class="secondary-btn ai-end-btn" id="aiEndBtn" type="button">结束对话</button>
+          </div>
+          <div class="ai-text-row">
+            <input id="aiTextInput" type="text" autocomplete="off" autocapitalize="sentences" spellcheck="false" placeholder="也可以打字，比如：I like football." aria-label="输入文字和 AI 聊天">
+            <button class="send-btn" id="aiSendBtn" type="button" disabled>发送</button>
+          </div>
+          <p class="ai-footnote">小橘由 DeepSeek 实时生成回答，会按量计费；请家长陪同。第一次用请允许麦克风。</p>
+        </div>
+      </div>
+    </section>
+
+  <!-- 家长设置 -->
+  <div class="modal" id="settingsModal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle" hidden>
+    <div class="modal-backdrop" data-close-settings></div>
+    <div class="modal-card">
+      <button class="modal-close" id="closeSettings" type="button" aria-label="关闭设置">✕</button>
+      <p class="modal-kicker">FOR PARENTS</p>
+      <h2 id="settingsTitle">家长设置</h2>
+      <p class="modal-sub">小橘会等孩子想完再继续，不替孩子抢答。</p>
+
+      <div class="setting-group">
+        <label class="setting-label">思考时间</label>
+        <div class="segmented" id="thinkOptions" role="group" aria-label="思考时间">
+          <button type="button" data-think="5">5 秒</button>
+          <button type="button" data-think="8">8 秒</button>
+          <button type="button" data-think="12">12 秒</button>
+        </div>
+        <p class="setting-help">问题读完后，先安静等这段时间；时间到了才出现回答按钮。下一题生效。</p>
+      </div>
+
+      <div class="setting-group">
+        <label class="setting-label">老师语速</label>
+        <div class="segmented" id="rateOptions" role="group" aria-label="老师语速">
+          <button type="button" data-rate="0.85">慢一点</button>
+          <button type="button" data-rate="1">正常</button>
+        </div>
+      </div>
+
+      <div class="setting-group">
+        <label class="setting-label">学习进度</label>
+        <div class="settings-progress" id="settingsProgress"></div>
+        <button class="danger-link" id="resetProgressBtn" type="button">清空小星星和聊过的记录</button>
+      </div>
+
+      <div class="setting-group ai-config-group" id="aiConfigGroup">
+        <label class="setting-label" for="aiKeyInput">AI 自由聊（DeepSeek 语音）</label>
+        <div class="ai-config-status" id="aiConfigStatus">未配置</div>
+        <p class="setting-help">AI 自由聊用 DeepSeek 官方 API：deepseek-flash 对话 + 语音识别(ASR) + 语音合成(TTS)。Key 只保存在这台电脑上，不会写进浏览器缓存；每次对话按量计费。</p>
+        <input class="ai-key-input" id="aiKeyInput" type="password" autocomplete="off" spellcheck="false" placeholder="粘贴 DeepSeek API Key（sk-...）" aria-label="DeepSeek API Key">
+        <div class="ai-config-row">
+          <label class="ai-inline-label" for="aiVoiceSelect">小橘音色</label>
+          <select class="ai-select" id="aiVoiceSelect" aria-label="小橘音色">
+            <option value="stella">海星 · 女声</option>
+            <option value="tide">暗潮 · 男声</option>
+          </select>
+          <button class="primary-btn ai-save-btn" id="aiSaveBtn" type="button">保存并测试</button>
+        </div>
+        <div class="ai-config-msg" id="aiConfigMsg" role="status"></div>
+        <div class="ai-config-links">
+          <button class="danger-link" id="aiClearBtn" type="button">清除已保存的 Key</button>
+          <a class="ai-doc-link" href="https://platform.deepseek.com/" target="_blank" rel="noopener">去 DeepSeek 开放平台创建 Key →</a>
+        </div>
+        <p class="setting-help">参考计费：语音识别约 0.78 元/小时，语音合成约 3 元/万字（以官方为准），另加模型 token 费；一轮短对话通常几分钱。需要先在开放平台开通/充值。</p>
+      </div>
+
+      <div class="privacy-note">
+        <strong>关于语音与数据</strong>
+        <p>课本陪练的回答不会上传，进度只保存在这台电脑上；语音由浏览器提供。使用 <b>AI 自由聊</b> 时，你的语音/文字会发送给 DeepSeek 用于识别、生成回答与朗读，并按 DeepSeek 官方计费；API Key 只保存在本机。若不希望使用 AI 语音，请只用上面的课本陪练，或直接在 AI 自由聊里打字（文字仍会发给 DeepSeek）。</p>
+      </div>
+      <button class="primary-btn modal-done" id="doneSettings" type="button">好啦</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="content.js"></script>
+  <script src="content-g56.js"></script>
+  <script src="content-index.js"></script>
+  <script src="app.js"></script>
+  <script src="ai-call.js"></script>
+</body>
+</html>

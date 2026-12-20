@@ -1,0 +1,13 @@
+# 私密配置（API Key），绝对不要提交
+.xiaoju/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 系统与临时文件
+.DS_Store
+*.log
+.venv/
+venv/
